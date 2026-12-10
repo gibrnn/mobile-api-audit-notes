@@ -1,6 +1,6 @@
 # Mobile API & Client Reversing — Notes and Case Studies
 
-Black-box work on Android game clients and their backends. Anonymised case studies, methodology, and tooling patterns. All client and operator names removed under NDA.
+Black-box work on Android game clients and their backends. Anonymised case studies, methodology, and tooling patterns. Conducted under a signed NDA for the operator. Engagement scope, dates, and client identity cannot be disclosed; all identifying details have been removed or generalised with the client's standing permission to publish methodology and anonymised findings.
 
 ## What this covers
 
