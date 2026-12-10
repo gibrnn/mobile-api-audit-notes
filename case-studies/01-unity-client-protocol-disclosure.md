@@ -3,6 +3,7 @@
 **Type:** Black-box, Android client + hall API + web API
 **Duration:** 14 days
 **Status:** Phase 1 partial, engagement complete
+**Date:** December 2026
 **Disclosure:** Anonymised. Operator, brand, hosts and identifiers removed.
 
 ## Summary
@@ -16,7 +17,7 @@ Server-side, one economy path was repeatable and unvalidated. The write tier was
 | ID | Severity | Title | Status |
 |---|---|---|---|
 | C-01 | Critical | Reward claim repeatable, fixed credit, no client validation | Proven |
-| C-02 | Critical | 14 balance-write operations reachable, gated only by source IP | Identified |
+| C-02 | Critical | 15 balance-write operations reachable, gated only by source IP | Identified |
 | C-03 | Critical | Entire client Lua shipped unencrypted | Proven |
 | C-04 | High | Game RTP values served to the client in cleartext | Proven |
 | C-05 | High | Full error-code oracle exposed | Proven |
@@ -60,3 +61,7 @@ IL2CPP metadata dump (Il2CppDumper), UnityPy AssetBundle extraction, `protoc --d
 4. TLS on internal and dev, IP-restrict.
 5. Encrypt the client bundle, strip GM tooling.
 6. Fix the field collision client-side.
+
+## What I'd do differently
+
+Characterise the tier gate on day one instead of the payloads. Four days went into request shapes for operations that were gated on source address anyway, and one read/write comparison would have shown the gate immediately. Route and permission first, body second.
